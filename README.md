@@ -23,6 +23,7 @@ Download counts for all of them: [antomanc.github.io/stats](https://antomanc.git
 
 ### Hardware and hacks
 
+- **[itek-rtk-pro-cfw](https://github.com/antomanc/itek-rtk-pro-cfw)**: custom 8051 firmware for a 240 Hz Realtek RTD2795 monitor. Soldered an ESP32 to the SPI flash to unlock the write-protect pin once, then enabled permanent DisplayPort-OTA flashing, fixed its broken EDIDs, replaced the boot logo, and added custom DDC/CI controls for fine-grained overdrive (with a Hyprland adaptive-overdrive daemon), 14-bit gamma, Ultra Vivid and DCR.
 - **[TrainerBridge](https://github.com/antomanc/TrainerBridge)**: ESP32 firmware that lets Zwift or MyWhoosh and a Garmin use the same smart trainer at once. [Install it from your browser](https://antomanc.github.io/TrainerBridge/).
 - **[scalebridge](https://github.com/antomanc/scalebridge)**: step on a Bluetooth bathroom scale and the weight shows up in Garmin Connect.
 - **[remote-dictation](https://github.com/antomanc/remote-dictation)**: offline push-to-talk dictation for Fire TV, from the remote's voice button.
